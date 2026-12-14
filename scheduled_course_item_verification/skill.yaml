@@ -7,20 +7,17 @@ skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - assistant-msg-836a0b36
-  - 57dd67c6
-  - bb31845b
-  - 69c97386
-  - assistant-msg-3089894b
-  - assistant-msg-cd02e6bd
-  - assistant-msg-a81d9897
-  - assistant-msg-901cff46
+  - 2bf6a699-9d1a-40e1-8fd1-91ba333f2a64
+  - 477180f8
+  - d4187f54
+  - 0f158a12
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Later scheduled course checks report each item only after reading its authoritative page, with no user correction for a merged activity, a wrong AM/PM window, a wrong group, or a drafted missed-session message without explicit evidence.
+    success_criterion: Later exam-date answers read the TimeEdit personal examination timetable first, with no user correction for an exam date taken from ULearn or the weekly timetable, and no exam date presented as final when TimeEdit labels it a draft.
     window_days: 30
   needs_review: false
-  rationale: Two incidents in the same window share one root cause. The assistant drafted a false missed final VR message to a lecturer after merging HSE VR attendance with Module 5 homework, and the user corrected that he had attended VR on 30 Sept in Group 22 and that VR and Module 5 have no correlation. The same day Quiz 3 was reported as 3 to 7 AM, then 3 to 7 PM, then three different windows, before the PM time was verified on the quiz page. Both failures came from reporting a secondary source or a merged record without re-reading the authoritative page for the exact item. Skill searches for ULearn checks, deadline verification, and authoritative source verification found no skill covering this method, and only one learned skill exists so no consolidation applies. This single new skill teaches one item at a time, separate activities, and message drafting only from explicit evidence.
-  review_after: 2026-12-05T06:23:21.421188+00:00
-  reviewed_at: 2026-11-05T06:23:21.421188+00:00
-  run_id: sirun_38f8baf074b9427fac070e115fdc4cc2
+  rationale: 'On 2026-12-04 the assistant told Kind the next exam was HSE on Friday 11 December, and Kind corrected it (2bf6a699-9d1a-40e1-8fd1-91ba333f2a64) that the EM2 final on Monday 7 December is the closest. The correction (477180f8) gave EM2 final Monday 7 December 14:30 to 17:30 in Alumni Hall at 40 percent from the TimeEdit personal examination timetable, and stated the mistake was looking only at the weekly timetable and ULearn, where no exam dates are posted. The managed skill scheduled_course_item_verification (revision 1ddc2413c377a6cf9021917f0a234fe8398340d0ef7be869f12a8cde783e2740) says to open the authoritative page for each item but never names TimeEdit as the only exam-date source, so the generic rule did not prevent this error. The update adds one narrow section naming TimeEdit as the exam-date source, forbidding ULearn and the weekly timetable for exam dates, and handling draft labels and double sittings. Other window signals were checked and rejected for a proposal: the Outlook blocks (48th on 2026-12-05) need a user approval action, the repeated handoff suppression rollups name trigger cadence rather than a teachable method, and the kiln finish-check and filter-deletion issues are already governed in conversation by Kind''s own kiln skill and by managed skills still inside their measurement windows (verify_delegated_results_before_reporting until 2026-12-22, long_running_loop_supervision until 2026-12-21, live_deploy_verification until 2027-01-02). Learned skills total 7 managed, below the 10-skill consolidation threshold.'
+  review_after: 2027-01-04T06:20:55.067363+00:00
+  reviewed_at: 2026-12-05T06:20:55.067363+00:00
+  run_id: sirun_da022870a4df4db8a5df91a1484947ee

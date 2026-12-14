@@ -12,6 +12,16 @@
 
 - When two sources disagree, report the authoritative page value and name the other source as conflicting, and do not blend the two values into one time.
 
+## Check exam dates on TimeEdit only
+
+- Open the TimeEdit personal examination timetable for the exam date, time, venue, and weight before you name the next exam or any exam date.
+
+- Treat ULearn and the weekly class timetable as having no exam dates, and do not answer an exam date from either source.
+
+- When TimeEdit labels the timetable a draft, say so and re-check it nearer the day instead of presenting the date as final.
+
+- When TimeEdit lists two sittings or venues for one exam, report both and ask the user to confirm which sitting is theirs instead of choosing one.
+
 ## Keep distinct activities separate
 
 - Keep attendance, homework, quizzes, tests, and labs as separate items even when they share a course or a topic.
@@ -53,3 +63,5 @@
 - Re-read the authoritative page after any correction, instead of patching the earlier report from memory.
 
 - Report a conflicting source as a conflict to resolve, instead of choosing the value that looks most likely.
+
+- Check TimeEdit again nearer each exam day when it is labelled a draft, instead of repeating the earlier date from memory.

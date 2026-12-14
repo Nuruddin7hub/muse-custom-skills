@@ -1,0 +1,21 @@
+name: verify_browser_landing_before_reporting
+title: Verify a Browser Landing Before Reporting It
+description: Check a browser tab actually landed on the intended site, with its URL and content visible, before you report the site as reached or checked.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-c8508329-4871-4cd5-a488-8db22943ee4e
+  - message:assistant-msg-46c30a71-1bd1-4e2b-8b0b-f9191f3b5c25
+  - message:assistant-msg-275fce32-c5f8-460d-9488-7ccc1cc01e85
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later browser checks report a site as reached only after the tab URL matches the target and its content is visible, with no false reached claim for a failed navigation and failed navigations reported as failed.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 5 Dec the evening Outlook check first claimed the browser had reached Outlook and then corrected itself the same evening because navigation had failed twice and the tab stayed on the new tab page (message:assistant-msg-c8508329-4871-4cd5-a488-8db22943ee4e, corrected in message:assistant-msg-46c30a71-1bd1-4e2b-8b0b-f9191f3b5c25), and the 6 Dec morning check recorded the 50th consecutive blocked Outlook check (message:assistant-msg-275fce32-c5f8-460d-9488-7ccc1cc01e85). No managed skill covers a general browser landing check: live_deploy_verification covers only deployed sites rendering, verify_delegated_results_before_reporting covers only delegated numbers against files on disk, and scheduled_course_item_verification covers only course items. A new narrow skill teaches the missing landing check instead of layering onto live_deploy_verification, which is still inside its measurement window until 2027-01-02. Other window signals were rejected: the Outlook block itself needs a user approval action, the 120 terminal failures carry no error detail beyond tool names, the repeated handoff suppression rollups name trigger cadence rather than a teachable method, and the 7 managed learned skills are below the 10-skill consolidation threshold.'
+  review_after: 2027-01-05T06:15:57.489336+00:00
+  reviewed_at: 2026-12-06T06:15:57.489336+00:00
+  run_id: sirun_c5d93059b8624fd8b2a9beccd224118f

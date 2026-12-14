@@ -1,0 +1,21 @@
+name: live_deploy_verification
+title: Verify a Live Deploy Renders
+description: Verify a deployed site actually renders in a real browser, with content mounted and no failed requests, before you report it as live.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - ~/workspace/custom-skills/kiln/references/ship.md
+  - ~/AGENTS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later deploys are reported live only after a real-browser check shows content mounted with zero failed requests and zero console errors, with no user correction for a blank or broken live page claimed as live.
+    window_days: 30
+  needs_review: false
+  rationale: 'Round 40 was called live on file existence and a 200, but its build pointed at /assets/ at the domain top while the site lives under /kind-hub/, so its JavaScript and CSS returned 404 and React never mounted. The user reloaded into a white blank page on 2026-12-02 and asked why, and the assistant admitted the earlier checks had confirmed only that files existed, never that the page rendered. The corrected check that followed, content mounted in a real browser with zero failed requests and zero console errors, verified the patched Round 40 and the Round 45 live push. No managed skill covers this post-deploy check: verify_delegated_results_before_reporting covers claimed numbers against files on disk, kiln references/ship.md covers pre-ship build checks only, and skill search found no skill covering live deploy rendering or base-path verification. A new narrow skill is used instead of layering onto verify_delegated_results_before_reporting, which is still inside its measurement window until 2026-12-22.'
+  review_after: 2027-01-02T06:15:04.894774+00:00
+  reviewed_at: 2026-12-03T06:15:04.894774+00:00
+  run_id: sirun_27dc1822ce0f40869dbc9e05d1523434
