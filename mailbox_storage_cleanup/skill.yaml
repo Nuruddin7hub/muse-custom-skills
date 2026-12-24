@@ -1,0 +1,26 @@
+name: mailbox_storage_cleanup
+title: Mailbox Storage Cleanup
+description: Free mailbox storage by auditing bulk mail, saving an inventory before deleting, and verifying what was kept, when the user asks to clear a nearly full mailbox.
+category: Communication
+include_in_prompt: false
+amends:
+  skill: email_management
+  reviewed_revision: aba9e13b30f4de63ceebb1f51201535217ca76b9bd03475f507abe19a4123dc7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:70de368f-b601-4dee-8402-f9e737580bcb
+  - message:assistant-msg-92cf1f0b-9664-9e0e-b694-27957e9f5679
+  - message:48e568f6-06c6-494c-b93c-751d3c9625ab
+  - message:assistant-msg-d3084934-9f5a-f2a2-199f-1b2f03799226
+  - message:c0cd819b-0d88-4274-a271-39c867580c56
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later mailbox cleanups where the user delegates the judgment proceed without bouncing a detailed keep or delete choice back, save and show the inventory before deleting, keep protected categories intact with no batch catching mail outside the intended folder undisclosed, and report verified before and after usage.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-22 the user asked for Outlook storage to be cleared as much as the assistant thought best, with everything deleted saved first in a file and an artifact (message:70de368f-b601-4dee-8402-f9e737580bcb). After the audit the assistant presented sender counts and asked the user to choose between deleting all mass mail and keeping the last 60 days (message:assistant-msg-92cf1f0b-9664-9e0e-b694-27957e9f5679), and the user replied that they did not understand and to just delete what the assistant thought best (message:48e568f6-06c6-494c-b93c-751d3c9625ab). The cleanup then freed about 2.5 GB with protected mail kept, but one archived announcement was caught by a batch (message:assistant-msg-d3084934-9f5a-f2a2-199f-1b2f03799226), and the user still had to ask where the artifact was after being told the record was ready and attached (message:c0cd819b-0d88-4274-a271-39c867580c56). The shipped email_management skill says only to resolve exactly which messages the user means and
+    to prefer what can be undone, which does not cover delegated judgment, inventory before deletion, folder scoped batches, or showing the record in the message that claims it is ready, so this amendment adds that method beside the base skill.
+  review_after: 2027-01-21 18:43:00+00:00
+  reviewed_at: 2026-12-22 18:43:00+00:00

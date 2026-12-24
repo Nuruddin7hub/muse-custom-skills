@@ -20,7 +20,7 @@
 
 - Treat silence past the stall threshold as a stall, even when no error was reported, and act on it in the same check.
 
-- Restart a stalled loop within one hour of detection, and resume it from the saved state on disk.
+- Restart a stalled loop in the same check that confirms the stall, and resume it from the saved state on disk.
 
 ## Decide direction changes instead of parking them
 
@@ -33,6 +33,20 @@
 - Check every coordinator brief before you send it for a flag, a question, or a deferred decision that the base skill does not state, and remove it before the coordinator starts.
 
 - Re-read the base skill intake rule before you add any new gate, and add a gate only when the base skill or the user states it in those words.
+
+## Preserve prior round evidence
+
+- Put the preservation rule in every coordinator and builder brief, because a fresh coordinator inherits only what its brief states.
+
+- Require every capture, measurement and sheet script to take the round or output folder as an explicit argument, with no default round or folder, and exit before writing when that argument is missing.
+
+- Resolve and print the target path before the script writes, and confirm it names the current round and holds no prior round evidence.
+
+- Stop and use a new versioned folder for a recapture when the target already holds evidence, and never overwrite or delete earlier stills, videos, reports or ledger entries to make room.
+
+- Verify after capture that the new files landed in the current round folder and that no earlier round folder changed during the run.
+
+- Disclose any overwrite at once with what was lost and what survives, and never present a surviving comparison sheet as the original evidence.
 
 ## Resume without rebuilding or overwriting
 
@@ -58,9 +72,9 @@
 
 ## Available connectors
 
-- Use muse.connector_search to find other connectors and muse.skill_search to find related skills.
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
 

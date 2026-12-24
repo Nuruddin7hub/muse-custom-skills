@@ -1,4 +1,4 @@
-# Verify Each Scheduled Course Item Before You Report It
+# Verify Each Course Item and Mark Before You Report It
 
 ## Check one item at a time
 
@@ -22,6 +22,22 @@
 
 - When TimeEdit lists two sittings or venues for one exam, report both and ask the user to confirm which sitting is theirs instead of choosing one.
 
+## Read marks and project grades from verified inputs
+
+- Read the header row and the full mark for every column before you report a component mark, and match each value to its component by the header rather than by position alone.
+
+- Re-read the table when a value could be a weight, a percentage, or a neighbouring column, and keep a blank cell blank instead of reporting it as zero.
+
+- Add the components yourself and compare the sum with any printed total, and report both numbers when they disagree instead of choosing one silently.
+
+- Verify the coursework weight, the final weight, the final paper full mark, and the grade threshold before you project what a final needs, and keep the paper full mark distinct from its weight.
+
+- Ask the user for the threshold or the paper full mark when no source states it, and do not assume a target such as 80 or 90 or a denominator equal to the weight.
+
+- Check whether the final has already been taken and which phase the user is in, so a projection is framed as what the paper needed rather than what to aim for when it is already done.
+
+- Give a labelled range instead of an exact number when the component weights inside coursework are unpublished, and show the blank counted as zero and blank excluded cases separately.
+
 ## Keep distinct activities separate
 
 - Keep attendance, homework, quizzes, tests, and labs as separate items even when they share a course or a topic.
@@ -44,7 +60,7 @@
 
 ## Present what you verified
 
-- Give the item name, the verified time or status, the group when it applies, and the source page you read for that item.
+- Give the item name, the verified time, status, or mark, the group when it applies, and the source page you read for that item, and show the threshold, full mark, and weight behind any grade projection.
 
 - Mark any item you could not open as unverified, and say what is still needed to verify it.
 

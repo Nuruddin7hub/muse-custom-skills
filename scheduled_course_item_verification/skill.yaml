@@ -1,6 +1,6 @@
 name: scheduled_course_item_verification
-title: Scheduled Course Item Verification
-description: Verify each course item against its authoritative page before reporting its time, status, or a missed session.
+title: Course Item and Marks Verification
+description: Verify each course item and mark against its authoritative page before reporting its time, status, missed session, or a grade projection.
 category: Learning and customization
 include_in_prompt: false
 skill_improvement:
@@ -12,12 +12,18 @@ skill_improvement:
   - d4187f54
   - 0f158a12
   - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - message:assistant-msg-f1b84885-1856-dd14-e437-e93207b2e9b2
+  - message:assistant-msg-c80ba6c2-6504-900b-7d67-1d3a01296b0f
+  - message:b3b06737-d87d-4f40-b325-4a5a701d7f10
+  - message:assistant-msg-1103122e-6ece-e24b-ed03-210ee7b86dd2
+  - message:b86e4966-fc56-4e93-970f-f464aa488edd
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Later exam-date answers read the TimeEdit personal examination timetable first, with no user correction for an exam date taken from ULearn or the weekly timetable, and no exam date presented as final when TimeEdit labels it a draft.
+    success_criterion: Later exam-date answers read the TimeEdit personal examination timetable first with no draft presented as final, and later mark reports and grade projections match component values to their column headers and full marks, reconcile component sums against printed totals, and use a verified grade threshold, paper full mark, and weight with no user correction for an assumed target or denominator.
     window_days: 30
   needs_review: false
-  rationale: 'On 2026-12-04 the assistant told Kind the next exam was HSE on Friday 11 December, and Kind corrected it (2bf6a699-9d1a-40e1-8fd1-91ba333f2a64) that the EM2 final on Monday 7 December is the closest. The correction (477180f8) gave EM2 final Monday 7 December 14:30 to 17:30 in Alumni Hall at 40 percent from the TimeEdit personal examination timetable, and stated the mistake was looking only at the weekly timetable and ULearn, where no exam dates are posted. The managed skill scheduled_course_item_verification (revision 1ddc2413c377a6cf9021917f0a234fe8398340d0ef7be869f12a8cde783e2740) says to open the authoritative page for each item but never names TimeEdit as the only exam-date source, so the generic rule did not prevent this error. The update adds one narrow section naming TimeEdit as the exam-date source, forbidding ULearn and the weekly timetable for exam dates, and handling draft labels and double sittings. Other window signals were checked and rejected for a proposal: the Outlook blocks (48th on 2026-12-05) need a user approval action, the repeated handoff suppression rollups name trigger cadence rather than a teachable method, and the kiln finish-check and filter-deletion issues are already governed in conversation by Kind''s own kiln skill and by managed skills still inside their measurement windows (verify_delegated_results_before_reporting until 2026-12-22, long_running_loop_supervision until 2026-12-21, live_deploy_verification until 2027-01-02). Learned skills total 7 managed, below the 10-skill consolidation threshold.'
-  review_after: 2027-01-04T06:20:55.067363+00:00
-  reviewed_at: 2026-12-05T06:20:55.067363+00:00
+  rationale: 'On 2026-12-04 the assistant told Kind the next exam was HSE on Friday 11 December, and Kind corrected it (2bf6a699-9d1a-40e1-8fd1-91ba333f2a64) that the EM2 final on Monday 7 December is the closest. The correction (477180f8) gave EM2 final Monday 7 December 14:30 to 17:30 in Alumni Hall at 40 percent from the TimeEdit personal examination timetable, and stated the mistake was looking only at the weekly timetable and ULearn, where no exam dates are posted. The managed skill scheduled_course_item_verification (revision 1ddc2413c377a6cf9021917f0a234fe8398340d0ef7be869f12a8cde783e2740) says to open the authoritative page for each item but never names TimeEdit as the only exam-date source, so the generic rule did not prevent this error. The update adds one narrow section naming TimeEdit as the exam-date source, forbidding ULearn and the weekly timetable for exam dates, and handling draft labels and double sittings. Update 2026-12-22: asked for the latest marks, the assistant reported
+    Digital Electronics quizzes as 11.5, 15, 10, 20 and later corrected them to 24, 10, blank, 15 as its own column misread (messages assistant-msg-f1b84885-1856-dd14-e437-e93207b2e9b2 and assistant-msg-1103122e-6ece-e24b-ed03-210ee7b86dd2), while a Signals printed total of 44.35 sat 1.00 above its components. It then projected finals to assumed 80 and 90 targets with denominators equal to the weights (message:assistant-msg-c80ba6c2-6504-900b-7d67-1d3a01296b0f), and the user had to supply that an A needs 85 percent, that three finals were papers out of 100 and one was 50 objective questions (message:b3b06737-d87d-4f40-b325-4a5a701d7f10), and that all finals were already finished and the semester break had started (message:b86e4966-fc56-4e93-970f-f464aa488edd). The existing skill verified item times and exam dates but said nothing about reading mark tables or projecting grades, so this update adds that section here rather than a separate overlapping skill.'
+  review_after: 2027-01-21T18:43:00+00:00
+  reviewed_at: 2026-12-22T18:43:00+00:00
   run_id: sirun_da022870a4df4db8a5df91a1484947ee
