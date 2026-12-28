@@ -1,0 +1,19 @@
+name: news_briefing_article_links
+title: News Briefing Story Links
+description: Link each story in a news briefing to its own article page when compiling a scheduled or requested news update.
+category: Communication
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-9a75b756-cd63-49cf-afa0-b8785d7c18f3
+  - message:assistant-msg-01a2b778-24b7-7b72-8596-821fb23b8f5c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later news briefings link every reported story to that story's own article page, with no story linked to a day index, category page, homepage, search page, or multi story summary page, and no single URL reused for two different stories.
+    window_days: 30
+  needs_review: false
+  rationale: 'The scheduled afternoon and evening updates already required a clickable link for every news story, yet the 2026-12-27 afternoon update linked a viral story to an NST news summary page and the evening update linked the Kyiv strike story to a One Turn day index page for 2026-12-27, even though the afternoon update had linked that same story to its CNA article. The previous evening update had shown the same aggregator date index pattern and was left as a watch item, so the repeat shows the generic link requirement is being met in form but not in substance. Skill search found no shipped or learned skill covering news briefing links, so this narrow skill teaches the missing per story article check instead of broadening an unrelated briefing skill.'
+  review_after: 2027-01-27T18:21:00+00:00
+  reviewed_at: 2026-12-27T18:21:00+00:00
