@@ -1,0 +1,16 @@
+name: security_alert_confirmation
+title: Security Alert Confirmation
+description: Ask the user to confirm a sign in or security alert in plain words that state exactly what confirming does and does not change.
+category: Privacy
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later security alert confirmations use plain choice wording that says confirming only marks the alert as confirmed by the user so reports stop flagging it and changes nothing on the provider side, with no shorthand such as close it and no user question about what the choice means.
+    window_days: 30
+  rationale: 'On 2026-12-27 the user asked what close them meant when offered that wording for security alerts, and the assistant explained it in plain words the same turn, so it was left as a watch item. On 2026-12-28 the morning update again offered a choice labelled Yes, that was me, close it for a new sign in alert, repeating the exact shorthand that had already confused the user. Skill search found no shipped or learned skill covering security alert confirmation wording, so this narrow skill teaches the plain wording instead of relying on general plain language guidance that did not prevent the repeat.'
+  needs_review: false
+  review_after: 2027-01-28T18:31:00+00:00
+  reviewed_at: 2026-12-28T18:31:00+00:00

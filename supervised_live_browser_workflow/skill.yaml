@@ -1,0 +1,16 @@
+name: supervised_live_browser_workflow
+title: Supervised Live Browser Workflow
+description: Work through a live browser page by page under the user's direction, completing each page before moving on when the user is supervising with go and stop calls.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Later supervised live browser work completes and selects everything on the current page before clicking next, never flips ahead through unanswered pages to batch them, matches the pace the user sets, and stops at once on a stop call with the current state reported.
+    window_days: 30
+  rationale: 'On 2026-12-28 the user set the workflow before starting a supervised course module, complete and select everything on the current page before clicking next in case going back is not allowed, and the assistant agreed to that rule in its reply. The assistant then scrolled slowly enough that the user corrected the pace, and later announced it would flip through the remaining quiz questions unanswered and bring them all back at once for a single approval, which drew an immediate stop and a correction naming the original instruction. No shipped or learned skill covers supervised page by page browser work, go and stop direction, or pace matching, so this narrow skill teaches that workflow instead of broadening a verification skill.'
+  needs_review: false
+  review_after: 2027-01-28T18:31:00+00:00
+  reviewed_at: 2026-12-28T18:31:00+00:00
