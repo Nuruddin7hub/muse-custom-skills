@@ -1,6 +1,6 @@
 name: supervised_live_browser_workflow
 title: Supervised Live Browser Workflow
-description: Work through a live browser page by page under the user's direction, completing each page before moving on when the user is supervising with go and stop calls.
+description: Prepare supervised live browser work at once and in parallel, completing each page before moving on and stopping before the final control for one submit word from the user.
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
@@ -8,9 +8,9 @@ skill_improvement:
   status: active
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Later supervised live browser work completes and selects everything on the current page before clicking next, never flips ahead through unanswered pages to batch them, matches the pace the user sets, and stops at once on a stop call with the current state reported.
+    success_criterion: Later supervised live browser work starts at once with independent items prepared in parallel, completes and selects everything on the current page including video and interactive parts before clicking next, never flips ahead through unanswered pages to batch them, treats a last page Continue as final submit and stops before it for one received submit word per item with silence never counted as that word, matches the pace the user sets, and stops at once on a stop call with the current state reported.
     window_days: 30
-  rationale: 'On 2026-12-28 the user set the workflow before starting a supervised course module, complete and select everything on the current page before clicking next in case going back is not allowed, and the assistant agreed to that rule in its reply. The assistant then scrolled slowly enough that the user corrected the pace, and later announced it would flip through the remaining quiz questions unanswered and bring them all back at once for a single approval, which drew an immediate stop and a correction naming the original instruction. No shipped or learned skill covers supervised page by page browser work, go and stop direction, or pace matching, so this narrow skill teaches that workflow instead of broadening a verification skill.'
+  rationale: 'On 2026-12-28 the user set the workflow before starting a supervised course module, complete and select everything on the current page before clicking next in case going back is not allowed, and the assistant agreed to that rule in its reply. The assistant then scrolled slowly enough that the user corrected the pace, and later announced it would flip through the remaining quiz questions unanswered and bring them all back at once for a single approval, which drew an immediate stop and a correction naming the original instruction. No shipped or learned skill covers supervised page by page browser work, go and stop direction, or pace matching, so this narrow skill teaches that workflow instead of broadening a verification skill. Update 2026-12-29: the user asked for all training assignments to be done at once in parallel with the same page rule and one submit word, repeated refusals and whenever you are ready wording escalated a distressed plea, and the user corrected that they are always ready and the work should start instantly. During the work that followed, a Continue on a final slide recorded completion before the submit word, and the user proposed that silence after four minutes should count as a stuck submit message, which the assistant declined while offering an advance submit word instead. The existing skill covered the page rule and stopping before final submit but not instant parallel preparation, stating a limit once with work moving, optional video and interactive parts, last page Continue as final submit, advance or short submit tokens, or silence never counting as consent, so this update adds those rules here.'
   needs_review: false
-  review_after: 2027-01-28T18:31:00+00:00
-  reviewed_at: 2026-12-28T18:31:00+00:00
+  review_after: 2027-01-28T18:22:00+00:00
+  reviewed_at: 2026-12-29T18:22:00+00:00
