@@ -1,4 +1,4 @@
-# Verify Each Course Item and Mark Before You Report It
+# Verify Each Course Item, Mark, and Enrolment Selection Before You Report It
 
 ## Check one item at a time
 
@@ -58,9 +58,21 @@
 
 - Never start an attempt or submit work while checking, unless the user explicitly told you to do so for that item.
 
+## Verify enrolment selections against the handbook plan
+
+- Read each course code, title, and credit value from the current enrolment screen or the programme handbook semester plan before you repeat it in a ready sheet or guidance, and treat an earlier ready sheet, summary, or memory note as a pointer that can carry a wrong code.
+
+- Decide whether a block can be deferred from the handbook plan for that semester, not from a missing tick on the screen, a friend's claim, or the block appearing in the portal, since a block can be offered in the portal in a semester where the plan does not list it.
+
+- Check a claim that a coordinator or registry email changed what to take in the mailbox itself before the user submits selections, and report what the search found or did not find instead of treating the claim as settled either way.
+
+- Add the selected credits yourself and compare the total with the handbook plan total before you tell the user the selection is complete, and name any block you are advising them to leave empty and why the plan allows it.
+
+- Correct a wrong code or plan reading in the same turn the screen or handbook shows it, and use the corrected value from then on instead of repeating the ready sheet version.
+
 ## Present what you verified
 
-- Give the item name, the verified time, status, or mark, the group when it applies, and the source page you read for that item, and show the threshold, full mark, and weight behind any grade projection.
+- Give the item name, the verified time, status, or mark, the group when it applies, and the source page you read for that item, show the threshold, full mark, and weight behind any grade projection, and name the handbook plan and credit total behind any enrolment selection.
 
 - Mark any item you could not open as unverified, and say what is still needed to verify it.
 

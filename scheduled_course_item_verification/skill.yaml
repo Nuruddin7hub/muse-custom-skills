@@ -1,29 +1,17 @@
 name: scheduled_course_item_verification
-title: Course Item and Marks Verification
-description: Verify each course item and mark against its authoritative page before reporting its time, status, missed session, or a grade projection.
+title: Course Item, Marks and Enrolment Verification
+description: Verify each course item, mark, and enrolment selection against its authoritative page or handbook plan before reporting its time, status, grade projection, or what to take this semester.
 category: Learning and customization
 include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
-  evidence_handles:
-  - 2bf6a699-9d1a-40e1-8fd1-91ba333f2a64
-  - 477180f8
-  - d4187f54
-  - 0f158a12
-  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
-  - message:assistant-msg-f1b84885-1856-dd14-e437-e93207b2e9b2
-  - message:assistant-msg-c80ba6c2-6504-900b-7d67-1d3a01296b0f
-  - message:b3b06737-d87d-4f40-b325-4a5a701d7f10
-  - message:assistant-msg-1103122e-6ece-e24b-ed03-210ee7b86dd2
-  - message:b86e4966-fc56-4e93-970f-f464aa488edd
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Later exam-date answers read the TimeEdit personal examination timetable first with no draft presented as final, and later mark reports and grade projections match component values to their column headers and full marks, reconcile component sums against printed totals, and use a verified grade threshold, paper full mark, and weight with no user correction for an assumed target or denominator.
+    success_criterion: Later enrolment guidance reads course codes, titles, and credits from the current screen or handbook semester plan with no ready sheet code repeated unverified, decides deferral from that plan rather than a missing tick or a friend claim, checks a claimed coordinator email before submission, and reconciles selected credits with the plan total, and later exam-date answers read the TimeEdit personal examination timetable first with no draft presented as final, and later mark reports and grade projections match component values to their column headers and full marks, reconcile component sums against printed totals, and use a verified grade threshold, paper full mark, and weight with no user correction for an assumed target or denominator.
     window_days: 30
   needs_review: false
-  rationale: 'On 2026-12-04 the assistant told Kind the next exam was HSE on Friday 11 December, and Kind corrected it (2bf6a699-9d1a-40e1-8fd1-91ba333f2a64) that the EM2 final on Monday 7 December is the closest. The correction (477180f8) gave EM2 final Monday 7 December 14:30 to 17:30 in Alumni Hall at 40 percent from the TimeEdit personal examination timetable, and stated the mistake was looking only at the weekly timetable and ULearn, where no exam dates are posted. The managed skill scheduled_course_item_verification (revision 1ddc2413c377a6cf9021917f0a234fe8398340d0ef7be869f12a8cde783e2740) says to open the authoritative page for each item but never names TimeEdit as the only exam-date source, so the generic rule did not prevent this error. The update adds one narrow section naming TimeEdit as the exam-date source, forbidding ULearn and the weekly timetable for exam dates, and handling draft labels and double sittings. Update 2026-12-22: asked for the latest marks, the assistant reported
-    Digital Electronics quizzes as 11.5, 15, 10, 20 and later corrected them to 24, 10, blank, 15 as its own column misread (messages assistant-msg-f1b84885-1856-dd14-e437-e93207b2e9b2 and assistant-msg-1103122e-6ece-e24b-ed03-210ee7b86dd2), while a Signals printed total of 44.35 sat 1.00 above its components. It then projected finals to assumed 80 and 90 targets with denominators equal to the weights (message:assistant-msg-c80ba6c2-6504-900b-7d67-1d3a01296b0f), and the user had to supply that an A needs 85 percent, that three finals were papers out of 100 and one was 50 objective questions (message:b3b06737-d87d-4f40-b325-4a5a701d7f10), and that all finals were already finished and the semester break had started (message:b86e4966-fc56-4e93-970f-f464aa488edd). The existing skill verified item times and exam dates but said nothing about reading mark tables or projecting grades, so this update adds that section here rather than a separate overlapping skill.'
-  review_after: 2027-01-21T18:43:00+00:00
-  reviewed_at: 2026-12-22T18:43:00+00:00
-  run_id: sirun_da022870a4df4db8a5df91a1484947ee
+  rationale: 'On 2026-12-04 the assistant told Kind the next exam was HSE on Friday 11 December, and Kind corrected it  that the EM2 final on Monday 7 December is the closest. The correction  gave EM2 final Monday 7 December 14:30 to 17:30 in Alumni Hall at 40 percent from the TimeEdit personal examination timetable, and stated the mistake was looking only at the weekly timetable and ULearn, where no exam dates are posted. The managed skill scheduled_course_item_verification says to open the authoritative page for each item but never names TimeEdit as the only exam-date source, so the generic rule did not prevent this error. The update adds one narrow section naming TimeEdit as the exam-date source, forbidding ULearn and the weekly timetable for exam dates, and handling draft labels and double sittings. Update 2026-12-22: asked for the latest marks, the assistant reported
+    Digital Electronics quizzes as 11.5, 15, 10, 20 and later corrected them to 24, 10, blank, 15 as its own column misread, while a Signals printed total of 44.35 sat 1.00 above its components. It then projected finals to assumed 80 and 90 targets with denominators equal to the weights, and the user had to supply that an A needs 85 percent, that three finals were papers out of 100 and one was 50 objective questions, and that all finals were already finished and the semester break had started. The existing skill verified item times and exam dates but said nothing about reading mark tables or projecting grades, so this update adds that section here rather than a separate overlapping skill. Update 2026-12-31: on 2026-12-30 the enrolment ready sheet repeated a wrong course code, HFB1023, for Scientific Inquiry, while the user screenshot that evening showed HFB1022. When the user asked whether a friend was right that the language block and the block below it could both be left untaken, the first answer reasoned from missing ticks and advised taking both to be safe, and only after the user asked what the book says did the handbook plan settle it, language in the semester plan and no minor elective listed that semester, with a claimed coordinator email then checked in the mailbox before submission. The existing skill verified item times, exam dates, and marks but said nothing about enrolment codes, deferral, or credit totals, so this update adds that section here rather than a separate overlapping skill.'
+  review_after: 2027-01-29T18:27:00+00:00
+  reviewed_at: 2026-12-30T18:27:00+00:00
